@@ -25,8 +25,8 @@ This project demonstrates defensive security engineering: parsing logs, identify
 ## Installation
 
 ```bash
-git clone https://github.com/Khanu123/Threat-Detection-Log-Analyzer.git
-cd Threat-Detection-Log-Analyzer
+git clone https://github.com/Khanu123/threat-detection-log-analyzer.git
+cd threat-detection-log-analyzer
 pip install -r requirements.txt
 ```
 
